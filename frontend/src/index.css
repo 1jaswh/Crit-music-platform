@@ -1,0 +1,169 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Root Variables for Consistent Styling */
+  :root {
+    --primary-color: #1a1a1a; /* Dark background for music theme */
+    --accent-color: #6200ea; /* Vibrant purple for buttons and highlights */
+    --text-color: #ffffff; /* White text for contrast */
+    --secondary-text: #b0bec5; /* Light gray for secondary text */
+    --card-bg: #2c2c2c; /* Dark card background */
+    --border-radius: 8px;
+    --transition: all 0.3s ease;
+  }
+  
+  /* Body Styling */
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+  }
+  
+  /* Container for Consistent Layout */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  /* Header Styling */
+  header {
+    background-color: var(--card-bg);
+    padding: 1rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  
+  nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: var(--transition);
+  }
+  
+  nav a:hover {
+    color: var(--accent-color);
+  }
+  
+  /* Product Card Styling */
+  .product-card {
+    background-color: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 15px;
+    margin: 10px;
+    transition: var(--transition);
+  }
+  
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  .product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+  }
+  
+  .product-card h3 {
+    font-size: 1.5rem;
+    margin: 10px 0;
+  }
+  
+  .product-card p {
+    color: var(--secondary-text);
+    font-size: 0.9rem;
+  }
+  
+  /* Buttons */
+  button, .btn {
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+  }
+  
+  button:hover, .btn:hover {
+    background-color: #7c4dff;
+  }
+  
+  /* Audio Player */
+  audio {
+    width: 100%;
+    margin: 10px 0;
+    border-radius: var(--border-radius);
+  }
+  
+  /* Forms */
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 20px auto;
+  }
+  
+  input, select {
+    padding: 10px;
+    border: 1px solid var(--secondary-text);
+    border-radius: var(--border-radius);
+    background-color: #333;
+    color: var(--text-color);
+  }
+  
+  input:focus, select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .container {
+      padding: 10px;
+    }
+  
+    nav a {
+      margin: 0 10px;
+      font-size: 0.9rem;
+    }
+  
+    .product-card {
+      margin: 5px;
+    }
+  
+    .product-card img {
+      height: 150px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    nav {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    button, .btn {
+      width: 100%;
+    }
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .fade-in {
+    animation: fadeIn 0.5s ease-in;
+  }

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <defs>
+    <linearGradient id="playGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4f46e5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Play button circle -->
+  <circle cx="12" cy="12" r="11" fill="url(#playGradient)" stroke="#3730a3" stroke-width="1"/>
+  
+  <!-- Play triangle -->
+  <path d="M9 7l8 5-8 5V7z" fill="white"/>
+</svg>
